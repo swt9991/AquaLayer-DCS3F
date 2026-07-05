@@ -2,6 +2,7 @@
 
 The UCID dataset used in this work can be accessed at: https://drive.google.com/file/d/1Fs2-k35Al4OkzoUngbV-sQlV8oETYQYy/view
 
+The PESDessinis5k dataset is available only upon authorization. Paper title: "Hardik Gourisaria, S Rama, A Jayanthi, T Gangey, and R Penikalapati. 2019. Generating captions for underwater images using deep learning models. In Conference on Artificial Intelligence: Research, Innovations and its Applications."
 
 The validation weights for this work are available at the following link:https://drive.google.com/file/d/1fV5DTg4fGJf4fOnfpaOSPXRkF-TPq8dh/view?usp=sharing
 
